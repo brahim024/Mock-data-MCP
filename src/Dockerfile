@@ -20,4 +20,4 @@ EXPOSE 8000
 ENV MONGO_URI="mongodb://mongo:27017/"
 
 # Run the FastAPI app
-CMD ["uvicorn", "src.main:app", "--host", "0.0.0.0", "--port", "8000","--reload"]
+CMD ["uvicorn", "src.api:app", "--host", "0.0.0.0", "--port", "8000","--reload"]
